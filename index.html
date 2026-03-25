@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lab Activity 3</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: 'Poppins', sans-serif;
+   background: linear-gradient(to right, #f067c7, #f294f5);
+   color: white;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+}
+
+/* HEADER */
+header {
+   background: rgb(240, 164, 230);
+}
+
+/* NAVIGATION */
+nav {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 15px 40px;
+}
+
+.logo img {
+   height: 50px;
+}
+
+nav ul {
+   list-style: none;
+   display: flex;
+   gap: 20px;
+}
+
+nav a {
+   color: white;
+   text-decoration: none;
+   font-weight: 600;
+}
+
+nav a:hover {
+   color: #FBD117;
+}
+
+/* HERO SECTION */
+.hero {
+   flex: 1;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 60px 40px;
+   gap: 40px;
+   flex-wrap: wrap;
+}
+
+.hero-img img {
+   width: 400px;
+   border-radius: 20px;
+   border: 5px solid #d653d6;
+}
+
+.hero-text {
+   max-width: 500px;
+}
+
+.hero-text h1 {
+   font-size: 32px;
+   margin-bottom: 10px;
+}
+
+.hero-text p {
+   margin-bottom: 20px;
+   line-height: 1.7;
+   text-align: justify;
+}
+
+.btn {
+   padding: 12px 25px;
+   background: #ce5c87;
+   color: white;
+   border-radius: 25px;
+   text-decoration: none;
+   font-weight: bold;
+}
+
+.btn:hover {
+   background: #a74c76;
+}
+
+/* FOOTER */
+footer {
+   text-align: center;
+   padding: 20px;
+   background: rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">
+<img src="lyn.jpg">
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="learnmore.html">Resume</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-img">
+<img src="girl.jpg">
+</div>
+
+<div class="hero-text">
+<h1>Hi, I am Ramos Derlyn Hope M.</h1>
+
+<p>
+I am 23 years old, currently residing in Sampaloc Manila. I am a BSIT MAA 
+student at National University - Manila. I love exploring technology, 
+designing websites, and learning programming languages. I am eager to 
+improve my skills and become a successful IT professional in the near future.
+</p>
+
+<a href="learnmore.html" class="btn">Learn More</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Ramos Derlyn Hope M. | BSIT MAA</p>
+</footer>
+
+</body>
+</html>
